@@ -1,4 +1,9 @@
-## Hi there 👋
+👋 Hi, I’m Sooraj Thomas  
+💼 Senior Technical Lead | Python | AI Systems | Cloud Architecture  
+🚀 Building scalable AI-powered backend systems using Python, FastAPI & LangGraph  
+🧠 Interested in: Developer Productivity, AI Tooling, and Cloud-Native Systems  
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/sooraj-thomas/) | [Email](soorajthomas.mec@gmail.com)
+
 
 <!--
 **soorajthomas/soorajthomas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
